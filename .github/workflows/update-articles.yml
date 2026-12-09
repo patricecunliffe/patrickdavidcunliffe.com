@@ -1,4 +1,4 @@
-# Checks your Medium and Substack feeds every day and updates "Latest writing".
+# Checks your Medium feed every 6 hours and updates "Latest writing".
 # To update straight away: Actions tab → "Update latest writing" → Run workflow.
 
 name: Update latest writing

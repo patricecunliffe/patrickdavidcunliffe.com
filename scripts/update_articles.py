@@ -1,10 +1,11 @@
-"""Refresh the "Latest writing" lists from the Medium and Substack feeds.
+"""Refresh the "Latest writing" list from the Medium feed.
 
 Runs every day on GitHub (see .github/workflows/update-articles.yml).
 It writes articles.json, which the page reads, and saves a small copy of
 each article's cover image in images/articles/.
 
-If a feed can't be reached, that list is left exactly as it was.
+If the feed can't be reached, the list is left exactly as it was.
+(Substack isn't included: it blocks GitHub's servers.)
 """
 
 import html
@@ -20,7 +21,6 @@ from PIL import Image, ImageOps
 
 FEEDS = {
     "medium": "https://medium.com/feed/@patrickdavidcunliffe",
-    "substack": "https://patrickdavidcunliffe.substack.com/feed",
 }
 HOW_MANY = 5
 IMAGE_SIZE = (480, 360)  # 4:3, about 3x the size it's shown at
@@ -64,17 +64,6 @@ def medium_items(root):
         }
 
 
-def substack_items(root):
-    for item in root.iter("item"):
-        enclosure = item.find("enclosure")
-        yield {
-            "title": clean(item.findtext("title")),
-            "description": clean(item.findtext("description")),
-            "href": (item.findtext("link") or "").split("?")[0],
-            "image_source": enclosure.get("url") if enclosure is not None else None,
-        }
-
-
 def save_image(source_url, name):
     """Download, crop to 4:3 and save as WebP. Returns the site path or None."""
     if not source_url:
@@ -96,8 +85,8 @@ def save_image(source_url, name):
 
 def main():
     current = json.loads(DATA_FILE.read_text()) if DATA_FILE.exists() else {}
-    updated = dict(current)
-    parsers = {"medium": medium_items, "substack": substack_items}
+    updated = {key: current[key] for key in FEEDS if key in current}
+    parsers = {"medium": medium_items}
 
     for platform, url in FEEDS.items():
         print(f"{platform}: {url}")

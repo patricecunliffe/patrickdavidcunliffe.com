@@ -89,21 +89,15 @@
       </div>
     </section>
 
-    <!-- Latest writing. The articles themselves are listed in script.js. -->
+    <!-- Latest writing. The articles come from articles.json, updated automatically from Medium. -->
     <section class="shell latest-writing-section" aria-labelledby="latest-writing-heading">
       <div class="latest-writing-heading">
         <div>
-          <p class="eyebrow">Recent writing</p>
+          <p class="eyebrow">Recent writing on Medium</p>
           <h2 id="latest-writing-heading">Latest writing.</h2>
         </div>
       </div>
-      <div class="writing-feed-toggle">
-        <div class="writing-feed-controls" role="group" aria-label="Choose a writing platform">
-          <button type="button" data-feed="medium" class="is-active" aria-pressed="true">Medium</button>
-          <button type="button" data-feed="substack" aria-pressed="false">Substack</button>
-        </div>
-        <div class="latest-article-grid feed-swap" aria-live="polite"></div>
-      </div>
+      <div class="latest-article-grid"></div>
     </section>
   </main>
 </body>
