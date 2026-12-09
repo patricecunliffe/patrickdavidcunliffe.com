@@ -1,0 +1,43 @@
+# Checks your Medium and Substack feeds every day and updates "Latest writing".
+# To update straight away: Actions tab → "Update latest writing" → Run workflow.
+
+name: Update latest writing
+
+on:
+  schedule:
+    - cron: "17 */6 * * *" # every 6 hours
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-articles
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Fetch the latest articles
+        run: |
+          pip install --quiet pillow
+          python scripts/update_articles.py
+
+      - name: Save changes
+        run: |
+          if git diff --quiet && [ -z "$(git ls-files --others --exclude-standard)" ]; then
+            echo "No new articles."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A articles.json images/articles
+          git commit -m "Update latest writing"
+          git push

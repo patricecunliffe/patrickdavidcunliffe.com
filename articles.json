@@ -1,0 +1,66 @@
+{
+  "medium": [
+    {
+      "title": "How I Use Notion as Shared Memory for ChatGPT and Claude",
+      "description": "Four databases keep my context when I switch tools, including Grok Bot, so I’m not starting from scratch.",
+      "href": "https://medium.com/@patrickdavidcunliffe/how-i-use-notion-as-shared-memory-for-chatgpt-and-claude-20f1fd42c8b7",
+      "image": "images/articles/medium-how-i-use-notion-as-shared-memory-for-chatgpt-and-claude-20f1fd42c8b7.webp"
+    },
+    {
+      "title": "I tracked my habits and screen time for a month. It didn’t change my life",
+      "description": "YouTube promised a transformation. I got a few honest insights, and a clear reason to write more often.",
+      "href": "https://medium.com/@patrickdavidcunliffe/i-tracked-my-habits-and-screen-time-for-a-month-it-didnt-change-my-life-d968092a2887",
+      "image": "images/articles/medium-i-tracked-my-habits-and-screen-time-for-a-month-it-didnt-change-my-life-d968092a.webp"
+    },
+    {
+      "title": "How I use Apple Notes to replace my physical notebook",
+      "description": "My simple setup for handwritten tasks, meeting notes and reminders.",
+      "href": "https://medium.com/@patrickdavidcunliffe/how-i-use-apple-notes-to-replace-my-physical-notebook-db9717559dfb",
+      "image": "images/articles/medium-how-i-use-apple-notes-to-replace-my-physical-notebook-db9717559dfb.webp"
+    },
+    {
+      "title": "One complication makes me want to wear my Apple Watch again",
+      "description": "Weathergraph earns a place on a wrist I usually keep minimal.",
+      "href": "https://medium.com/@patrickdavidcunliffe/one-complication-makes-me-want-to-wear-my-apple-watch-again-e253af54b2f8",
+      "image": "images/articles/medium-one-complication-makes-me-want-to-wear-my-apple-watch-again-e253af54b2f8.webp"
+    },
+    {
+      "title": "Three iPhone Duo shortcuts I use every day",
+      "description": "A distraction-free reading mode, a way back home and one fix for accidental pocket calls.",
+      "href": "https://medium.com/@patrickdavidcunliffe/three-iphone-duo-shortcuts-i-use-every-day-a74d0373ef10",
+      "image": "images/articles/medium-three-iphone-duo-shortcuts-i-use-every-day-a74d0373ef10.webp"
+    }
+  ],
+  "substack": [
+    {
+      "title": "How I Use Apple Notes as My Daily Journal",
+      "description": "A five-minute morning automation turned my worst habit into my best one.",
+      "href": "https://patrickdavidcunliffe.substack.com/p/how-i-use-apple-notes-as-my-daily",
+      "image": "images/articles/substack-how-i-use-apple-notes-as-my-daily.webp"
+    },
+    {
+      "title": "Two shortcuts that make my iPhone Duo a better reading device",
+      "description": "A distraction-free reading mode and an easy way back to my everyday setup.",
+      "href": "https://patrickdavidcunliffe.substack.com/p/two-shortcuts-that-make-my-iphone",
+      "image": "images/articles/substack-two-shortcuts-that-make-my-iphone.webp"
+    },
+    {
+      "title": "Stop Using Complicated Apple Watch Faces. Use Widgets Instead.",
+      "description": "The simpler setup keeps my watch useful without turning it into another distraction.",
+      "href": "https://patrickdavidcunliffe.substack.com/p/stop-using-complicated-apple-watch",
+      "image": "images/articles/substack-stop-using-complicated-apple-watch.webp"
+    },
+    {
+      "title": "I Replaced the Today View in Apple Reminders With Smart Lists",
+      "description": "A setup that tells you what to do first, not just what to do",
+      "href": "https://patrickdavidcunliffe.substack.com/p/i-replaced-the-today-view-in-apple",
+      "image": "images/articles/substack-i-replaced-the-today-view-in-apple.webp"
+    },
+    {
+      "title": "The iPad Mini Has Completely Replaced My Kindle",
+      "description": "And I honestly didn’t see it coming",
+      "href": "https://patrickdavidcunliffe.substack.com/p/the-ipad-mini-has-completely-replaced",
+      "image": "images/articles/substack-the-ipad-mini-has-completely-replaced.webp"
+    }
+  ]
+}
