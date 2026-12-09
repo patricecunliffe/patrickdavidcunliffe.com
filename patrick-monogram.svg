@@ -1,0 +1,12 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    .background { fill: #111111; }
+    .foreground { fill: #ffffff; }
+    @media (prefers-color-scheme: dark) {
+      .background { fill: #ffffff; }
+      .foreground { fill: #111111; }
+    }
+  </style>
+  <rect class="background" x="2" y="2" width="60" height="60" rx="16"/>
+  <path class="foreground" fill-rule="evenodd" clip-rule="evenodd" d="M18 49V15H35C44 15 50 20.6 50 29.5C50 38.4 44 44 35 44H28V49H18ZM28 23V36H34.5C38.5 36 41 33.7 41 29.5C41 25.3 38.5 23 34.5 23H28Z"/>
+</svg>
