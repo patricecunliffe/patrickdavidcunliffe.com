@@ -144,7 +144,7 @@ h1, h2, h3, p { margin-top: 0; }
   box-shadow: 2px 2px var(--line);
   transition: transform .16s, box-shadow .16s, background .16s;
 }
-.social-links a:hover { transform: translate(-1px, -1px); box-shadow: 3px 3px var(--line); background: var(--lemon); }
+.social-links a:hover { transform: translate(-1px, -1px); box-shadow: 3px 3px var(--line); background: var(--sky); }
 .social-links a:active { transform: translate(2px, 2px); box-shadow: 0 0 var(--line); }
 .social-links a:focus-visible { outline: 3px solid var(--sky); outline-offset: 3px; }
 .social-links svg { width: 20px; height: 20px; }
