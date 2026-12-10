@@ -128,6 +128,27 @@ h1, h2, h3, p { margin-top: 0; }
   height: auto;
 }
 
+/* ---------- Social links ---------- */
+
+.social-links { display: flex; gap: 10px; margin-top: 16px; }
+
+.social-links a {
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  border: 2px solid var(--line);
+  border-radius: 50%;
+  background: var(--white);
+  color: var(--ink);
+  box-shadow: 2px 2px var(--line);
+  transition: transform .16s, box-shadow .16s, background .16s;
+}
+.social-links a:hover { transform: translate(-1px, -1px); box-shadow: 3px 3px var(--line); background: var(--lemon); }
+.social-links a:active { transform: translate(2px, 2px); box-shadow: 0 0 var(--line); }
+.social-links a:focus-visible { outline: 3px solid var(--sky); outline-offset: 3px; }
+.social-links svg { width: 20px; height: 20px; }
+
 /* ---------- Link cards ---------- */
 
 .links-section {
@@ -312,6 +333,9 @@ h1, h2, h3, p { margin-top: 0; }
   .hero { padding-block: 22px 12px; }
   .hero-visual { width: 104px; min-height: 110px; }
   .portrait-arch { width: 104px; height: 110px; }
+  .social-links { margin-top: 12px; }
+  .social-links a { width: 38px; height: 38px; }
+  .social-links svg { width: 18px; height: 18px; }
 
   .links-section {
     width: min(100% - 28px, 760px);
