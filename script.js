@@ -19,6 +19,8 @@ function showArticles(articles) {
     card.href = article.href;
     card.target = "_blank";
     card.rel = "noreferrer";
+    card.dataset.goatcounterClick = "article-" + article.href.split("/").pop();
+    card.dataset.goatcounterTitle = "Article: " + article.title;
 
     const copy = el("div", "latest-article-copy");
     copy.append(el("h3", "", article.title), el("p", "", article.description));
@@ -35,6 +37,9 @@ function showArticles(articles) {
     return card;
   });
   grid.replaceChildren(...cards);
+
+  // Let the visitor stats count taps on these cards too
+  if (window.goatcounter && window.goatcounter.bind_events) window.goatcounter.bind_events();
 }
 
 fetch("articles.json", { cache: "no-cache" })
