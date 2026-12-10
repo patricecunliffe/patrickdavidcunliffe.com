@@ -293,6 +293,25 @@ h1, h2, h3, p { margin-top: 0; }
   line-height: 1.48;
 }
 
+/* Small "Made by me" note under the articles */
+.made-by-me { margin-top: 36px; }
+.made-by-me .eyebrow { margin-bottom: 8px; }
+.made-by-me p:last-child {
+  margin-bottom: 0;
+  color: var(--muted);
+  font-size: 1rem;
+  line-height: 1.48;
+}
+.made-by-me a {
+  color: var(--ink);
+  font-weight: 620;
+  text-decoration: underline;
+  text-decoration-thickness: 1.5px;
+  text-underline-offset: 3px;
+}
+.made-by-me a:hover { text-decoration-thickness: 2.5px; }
+.made-by-me a:focus-visible { outline: 3px solid var(--sky); outline-offset: 2px; border-radius: 4px; }
+
 .latest-article-image {
   width: 100%;
   aspect-ratio: 4 / 3;
