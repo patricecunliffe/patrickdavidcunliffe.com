@@ -1,6 +1,12 @@
 {
   "medium": [
     {
+      "title": "A month with the iPhone Duo: the settings I’d change on day one",
+      "description": "From volume buttons that follow the way I hold it to the lock setting I couldn’t wait to turn off.",
+      "href": "https://medium.com/@patrickdavidcunliffe/a-month-with-the-iphone-duo-the-settings-id-change-on-day-one-e59ecbd88bf5",
+      "image": "images/articles/medium-a-month-with-the-iphone-duo-the-settings-id-change-on-day-one-e59ecbd88bf5.webp"
+    },
+    {
       "title": "How I Use Notion as Shared Memory for ChatGPT and Claude",
       "description": "Four databases keep my context when I switch tools, including Grok Bot, so I’m not starting from scratch.",
       "href": "https://medium.com/@patrickdavidcunliffe/how-i-use-notion-as-shared-memory-for-chatgpt-and-claude-20f1fd42c8b7",
@@ -23,12 +29,6 @@
       "description": "Weathergraph earns a place on a wrist I usually keep minimal.",
       "href": "https://medium.com/@patrickdavidcunliffe/one-complication-makes-me-want-to-wear-my-apple-watch-again-e253af54b2f8",
       "image": "images/articles/medium-one-complication-makes-me-want-to-wear-my-apple-watch-again-e253af54b2f8.webp"
-    },
-    {
-      "title": "Three iPhone Duo shortcuts I use every day",
-      "description": "A distraction-free reading mode, a way back home and one fix for accidental pocket calls.",
-      "href": "https://medium.com/@patrickdavidcunliffe/three-iphone-duo-shortcuts-i-use-every-day-a74d0373ef10",
-      "image": "images/articles/medium-three-iphone-duo-shortcuts-i-use-every-day-a74d0373ef10.webp"
     }
   ]
 }
