@@ -1,6 +1,12 @@
 {
   "medium": [
     {
+      "title": "8 ways to quickly capture tasks into your Apple Reminders inbox",
+      "description": "From my Apple Watch to my Mac, here is how I get every task out of my head and into Reminders.",
+      "href": "https://medium.com/@patrickdavidcunliffe/8-ways-to-quickly-capture-tasks-into-your-apple-reminders-inbox-141513f39043",
+      "image": "images/articles/medium-8-ways-to-quickly-capture-tasks-into-your-apple-reminders-inbox-141513f39043.webp"
+    },
+    {
       "title": "A month with the iPhone Duo: the settings I’d change on day one",
       "description": "From volume buttons that follow the way I hold it to the lock setting I couldn’t wait to turn off.",
       "href": "https://medium.com/@patrickdavidcunliffe/a-month-with-the-iphone-duo-the-settings-id-change-on-day-one-e59ecbd88bf5",
@@ -23,12 +29,6 @@
       "description": "My simple setup for handwritten tasks, meeting notes and reminders.",
       "href": "https://medium.com/@patrickdavidcunliffe/how-i-use-apple-notes-to-replace-my-physical-notebook-db9717559dfb",
       "image": "images/articles/medium-how-i-use-apple-notes-to-replace-my-physical-notebook-db9717559dfb.webp"
-    },
-    {
-      "title": "One complication makes me want to wear my Apple Watch again",
-      "description": "Weathergraph earns a place on a wrist I usually keep minimal.",
-      "href": "https://medium.com/@patrickdavidcunliffe/one-complication-makes-me-want-to-wear-my-apple-watch-again-e253af54b2f8",
-      "image": "images/articles/medium-one-complication-makes-me-want-to-wear-my-apple-watch-again-e253af54b2f8.webp"
     }
   ]
 }
