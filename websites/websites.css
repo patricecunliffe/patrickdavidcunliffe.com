@@ -1,6 +1,6 @@
 /* PDC Studio page. Builds on ../styles.css (same colours and card style). */
 .site-bar { display: flex; justify-content: space-between; align-items: center; padding-block: 18px; }
-.brand { font-weight: 700; letter-spacing: -.03em; font-size: 1.1rem; }
+.brand { display: inline-flex; align-items: center; gap: 6px; font-weight: 700; letter-spacing: -.03em; font-size: 1.1rem; }
 .brand-mark { display: inline-block; padding: 2px 8px; margin-right: 4px; background: var(--lemon); border: 2px solid var(--line); border-radius: 8px; font-weight: 800; }
 .bar-cta { padding: 8px 16px; border: 2px solid var(--line); border-radius: 999px; background: var(--white); font-weight: 650; font-size: .9rem; box-shadow: 2px 2px var(--line); }
 
@@ -55,3 +55,5 @@ details p { margin: 10px 0 0; }
   .w-grid, .price-box { grid-template-columns: 1fr; }
   .w-hero { padding-block: 22px 20px; }
 }
+
+.brand-logo { height: 34px; width: auto; }

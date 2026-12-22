@@ -1,7 +1,6 @@
 /* Enquiry form.
-   To receive enquiries in an inbox: create a form at a form service (for example Formspree),
-   then put its address in data-endpoint on the <form> in index.html.
-   Until then, the form opens an email to the fallback address instead. */
+   Submissions go to the address in data-endpoint on the <form> in index.html (FormSubmit, which emails them on).
+   If that is blank, the form opens an email to data-fallback-email instead. */
 const form = document.getElementById("enquiry-form");
 const status = document.getElementById("form-status");
 
