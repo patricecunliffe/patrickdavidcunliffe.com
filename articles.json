@@ -1,6 +1,12 @@
 {
   "medium": [
     {
+      "title": "The small iOS 27.3 changes I’m actually using",
+      "description": "Darker websites, a better bedside clock and two Calendar buttons within reach.",
+      "href": "https://medium.com/@patrickdavidcunliffe/the-small-ios-27-3-changes-im-actually-using-27dcc0c2ea7c",
+      "image": "images/articles/medium-the-small-ios-27-3-changes-im-actually-using-27dcc0c2ea7c.webp"
+    },
+    {
       "title": "8 ways to quickly capture tasks into your Apple Reminders inbox",
       "description": "From my Apple Watch to my Mac, here is how I get every task out of my head and into Reminders.",
       "href": "https://medium.com/@patrickdavidcunliffe/8-ways-to-quickly-capture-tasks-into-your-apple-reminders-inbox-141513f39043",
@@ -23,12 +29,6 @@
       "description": "YouTube promised a transformation. I got a few honest insights, and a clear reason to write more often.",
       "href": "https://medium.com/@patrickdavidcunliffe/i-tracked-my-habits-and-screen-time-for-a-month-it-didnt-change-my-life-d968092a2887",
       "image": "images/articles/medium-i-tracked-my-habits-and-screen-time-for-a-month-it-didnt-change-my-life-d968092a.webp"
-    },
-    {
-      "title": "How I use Apple Notes to replace my physical notebook",
-      "description": "My simple setup for handwritten tasks, meeting notes and reminders.",
-      "href": "https://medium.com/@patrickdavidcunliffe/how-i-use-apple-notes-to-replace-my-physical-notebook-db9717559dfb",
-      "image": "images/articles/medium-how-i-use-apple-notes-to-replace-my-physical-notebook-db9717559dfb.webp"
     }
   ]
 }
