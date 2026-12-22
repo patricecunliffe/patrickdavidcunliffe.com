@@ -60,7 +60,7 @@
       </div>
       <ul class="plain-list">
         <li>No GST is added to these prices.</li>
-        <li><strong>Stay six months and the website is yours.</strong> After that, you can keep going or take it with you, and I'll hand everything over. If you leave sooner, you keep your domain, photos and wording, but the website itself stays with me.</li>
+        <li><strong>Stay a year and the website is yours.</strong> After that, you can keep going or take it with you, and I'll hand everything over. If you leave sooner, the website stays with me, but your photos and wording are always yours.</li>
         <li>Need something extra, like online sales or regular content uploads? Ask and I'll quote it separately.</li>
       </ul>
     </section>
@@ -70,7 +70,7 @@
       <ol class="steps">
         <li><span>1</span><div><h3>Tell me about your business</h3><p>Send the short form below. I'll reply to check it's a good fit and answer questions. Nothing to pay at this stage.</p></div></li>
         <li><span>2</span><div><h3>See a preview</h3><p>I put together a private preview of your homepage. You tell me what to change. Setup is paid once you're happy with the plan.</p></div></li>
-        <li><span>3</span><div><h3>Go live</h3><p>I finish the site, launch it on your domain and look after it from there. The monthly plan starts when the site is live.</p></div></li>
+        <li><span>3</span><div><h3>Go live</h3><p>I finish the site, launch it and look after it from there. The monthly plan starts when the site is live.</p></div></li>
       </ol>
     </section>
 
@@ -87,7 +87,7 @@
 
     <section class="shell w-section" aria-labelledby="faq-h">
       <h2 id="faq-h">Common questions</h2>
-      <details><summary>Who owns the website and domain?</summary><p>Your domain stays registered in your name, and your photos and wording are always yours. Stay six months and the website itself is yours too, and I'll hand everything over. If you leave sooner, the website stays with me.</p></details>
+      <details><summary>Who owns the website?</summary><p>Your photos and wording are always yours. Stay a year and the website itself is yours too, and I'll hand everything over. If you leave sooner, the website stays with me.</p></details>
       <details><summary>What if I already have a website?</summary><p>That's fine. Tell me the address and what's not working. I'll say honestly whether a fresh site or a few fixes makes more sense.</p></details>
       <details><summary>What isn't included?</summary><p>Logos, photography, online shops, booking systems, ongoing SEO and ads. I can quote some of these separately, and I'll tell you up front if something is outside what I do.</p></details>
       <details><summary>How long does it take?</summary><p>Once I have your details, photos and an agreed scope, I aim to have a private preview ready within five business days.</p></details>
@@ -98,15 +98,16 @@
     <section class="shell w-section enquire" id="enquire" aria-labelledby="enq-h">
       <h2 id="enq-h">Send an enquiry</h2>
       <p>Four quick questions. I'll reply within a couple of business days.</p>
-      <form id="enquiry-form" class="enq-form" method="post" data-endpoint="https://formsubmit.co/ajax/pdcunliffe@outlook.com" data-fallback-email="pdcunliffe@outlook.com">
+      <form id="enquiry-form" class="enq-form" method="post" data-endpoint="https://api.web3forms.com/submit" data-fallback-email="pdcunliffe@outlook.com">
         <label>Your name<input name="name" type="text" autocomplete="name" required></label>
         <label>Your email<input name="email" type="email" autocomplete="email" required></label>
         <label>Business name<input name="business" type="text" autocomplete="organization" required></label>
         <label>Current website (if you have one)<input name="website" type="text" inputmode="url" placeholder="Leave blank if none"></label>
         <label>What do you need?<textarea name="need" rows="4" required></textarea></label>
-        <input type="hidden" name="_subject" value="New PDC Studio enquiry">
-        <input type="hidden" name="_template" value="table">
-        <input class="hp" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <input type="hidden" name="access_key" value="YOUR_WEB3FORMS_ACCESS_KEY">
+        <input type="hidden" name="subject" value="New PDC Studio enquiry">
+        <input type="hidden" name="from_name" value="PDC Studio website">
+        <input class="hp" type="text" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true">
         <button class="btn" type="submit">Send enquiry</button>
         <p class="form-note" id="form-status" role="status"></p>
       </form>

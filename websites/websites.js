@@ -1,14 +1,14 @@
 /* Enquiry form.
-   Submissions go to the address in data-endpoint on the <form> in index.html (FormSubmit, which emails them on).
-   If that is blank, the form opens an email to data-fallback-email instead. */
+   Submissions go to the address in data-endpoint on the <form> in index.html (Web3Forms, which emails them on; the access key is a hidden field in the form).
+   If the key is still the placeholder, the form opens an email to data-fallback-email instead. */
 const form = document.getElementById("enquiry-form");
 const status = document.getElementById("form-status");
 
 form.addEventListener("submit", async (event) => {
   event.preventDefault();
   const data = new FormData(form);
-  if (data.get("_gotcha")) return; // spam trap
-  const endpoint = form.dataset.endpoint;
+  if (data.get("botcheck")) return; // spam trap
+  const endpoint = String(data.get("access_key")).startsWith("YOUR_") ? "" : form.dataset.endpoint;
 
   if (endpoint) {
     status.textContent = "Sending...";
