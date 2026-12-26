@@ -1,6 +1,12 @@
 {
   "medium": [
     {
+      "title": "The iPhone Duo and Apple Watch are my new favourite pairing",
+      "description": "I didn’t expect a wallet case to be the thing that made my watch useful again.",
+      "href": "https://medium.com/@patrickdavidcunliffe/the-iphone-duo-and-apple-watch-are-my-new-favourite-pairing-ea3b8b20f01f",
+      "image": "images/articles/medium-the-iphone-duo-and-apple-watch-are-my-new-favourite-pairing-ea3b8b20f01f.webp"
+    },
+    {
       "title": "The small iOS 27.3 changes I’m actually using",
       "description": "Darker websites, a better bedside clock and two Calendar buttons within reach.",
       "href": "https://medium.com/@patrickdavidcunliffe/the-small-ios-27-3-changes-im-actually-using-27dcc0c2ea7c",
@@ -23,12 +29,6 @@
       "description": "Four databases keep my context when I switch tools, including Grok Bot, so I’m not starting from scratch.",
       "href": "https://medium.com/@patrickdavidcunliffe/how-i-use-notion-as-shared-memory-for-chatgpt-and-claude-20f1fd42c8b7",
       "image": "images/articles/medium-how-i-use-notion-as-shared-memory-for-chatgpt-and-claude-20f1fd42c8b7.webp"
-    },
-    {
-      "title": "I tracked my habits and screen time for a month. It didn’t change my life",
-      "description": "YouTube promised a transformation. I got a few honest insights, and a clear reason to write more often.",
-      "href": "https://medium.com/@patrickdavidcunliffe/i-tracked-my-habits-and-screen-time-for-a-month-it-didnt-change-my-life-d968092a2887",
-      "image": "images/articles/medium-i-tracked-my-habits-and-screen-time-for-a-month-it-didnt-change-my-life-d968092a.webp"
     }
   ]
 }
